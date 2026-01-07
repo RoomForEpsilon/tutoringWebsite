@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* background-color: #FEF9F3; */
+    /* background-color: rgb(254, 238, 145); */
+    background-color: #FFF2C6;
+}
+
+main {
+    display: inline-flex;
+}
+
+/* colors
+    rgb(140, 228, 255)
+    rgb(255, 162, 57)
+    rgb(255, 86, 86)
+*/
+
+/* more colors
+FFF2C6
+FFF8DE
+AAC4F5
+8CA9FF
+*/
+
+.nav-bar {
+    display: inline-flex;
+    height: 50px;
+    width: 100%;
+    gap: 4px;
+}
+
+.nav-bar ul {
+    display: inline-flex;
+    list-style-type: none;
+}
+
+.nav-bar li {
+    text-decoration: none;
+    font-size: large; 
+    margin: 5px;
+    padding: 4px; 
+    /* background-color: #FEF9F3; */
+    /* background-color: rgb(254, 238, 145); */
+    background-color: #FFF8DE;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 3px 3px;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-bar a:hover {
+    color: gray;
+}
+
+.subjects {
+    display: inline-flex;
+}
+
+.math , .science {
+    background-color: #FFF8DE;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 5px 5px;
+    margin: 10px;
+    padding: 6px;
+}
+
+.math h1, .science h1 {
+    background-color: #8CA9FF;
+    border-radius: 15px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.subjects ul {
+    list-style-type: none;
+}
+
+.profile-photo img {
+    height: 250px;
+    width: 350px;
+    border-radius: 35%;
+}
